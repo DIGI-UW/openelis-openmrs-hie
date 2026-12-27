@@ -154,7 +154,7 @@ services:
           FHIR_DATASOURCE_URL : "jdbc:postgresql://db.openelis.org:5432/clinlims?currentSchema=clinlims"
           FHIR_DATASOURCE_USERNAME: "clinlims"
           FHIR_DATASOURCE_PASSWORD: ${OE_DB_PASSWORD}
-          FHIR_SERVER_ADRESS: "http://fhir.openelis.org:8080/fhir/"
+          FHIR_SERVER_ADRESS: "https://fhir.openelis.org:8443/fhir/"
 
         logging: *local-logging                       
         volumes:
